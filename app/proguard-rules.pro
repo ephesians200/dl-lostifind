@@ -1,0 +1,3 @@
+-keep class com.dl.lostifind.data.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

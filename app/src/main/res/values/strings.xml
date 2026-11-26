@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DL LostiFind</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_browse">Browse</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_back_to_sign_in">Back to Sign In</string>
+
+    <!-- Login-required prompts (shown when a signed-out user tries a members-only action) -->
+    <string name="login_required_report">⚠ Please log in to submit a report.</string>
+    <string name="login_required_message">⚠ Please log in to send a message.</string>
+
+    <!-- Forgot password flow -->
+    <string name="forgot_password_link">Forgot password?</string>
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_intro">Enter your username and we\'ll ask your security question to verify it\'s you.</string>
+    <string name="forgot_password_no_account">No account found with that username, or no security question is on file for it.</string>
+    <string name="forgot_password_answer_hint">Answer is case-insensitive</string>
+    <string name="forgot_password_mismatch">Passwords do not match.</string>
+    <string name="forgot_password_success_title">Your password has been reset.</string>
+    <string name="forgot_password_success_body">You can now sign in with your new password.</string>
+    <string name="security_question_label">Security Question</string>
+    <string name="security_answer_label">Your Answer</string>
+
+    <!-- Admin: delete confirmation -->
+    <string name="delete_post_title">Remove this report?</string>
+    <string name="delete_post_body">"\u201C%1$s\u201D will be permanently removed, along with its photo and chat history. This can\'t be undone."</string>
+</resources>
